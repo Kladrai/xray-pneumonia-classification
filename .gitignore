@@ -1,0 +1,29 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# jupyter
+.ipynb_checkpoints/
+
+# dataset (download it from Kaggle, see data/README.md)
+data/*
+!data/README.md
+
+# trained model binaries (over GitHub's 100 MB limit)
+*.keras
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
